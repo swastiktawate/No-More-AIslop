@@ -1,4 +1,4 @@
-# ai-slop-check
+# No-More-AIslop
 
 A skill that checks a website for the 7 signs of AI slop and gives concrete
 fixes so the site reads as human-made.

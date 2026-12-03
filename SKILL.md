@@ -1,5 +1,5 @@
 ---
-name: ai-slop-check
+name: No-More-AIslop
 description: >-
   Check a website for the 7 signs of AI slop and fix them so the site reads
   as human-made. Use when the user says "check this site for AI slop",
@@ -9,7 +9,7 @@ description: >-
   is AI slop" (Instagram, 1 Dec 2026).
 ---
 
-# ai-slop-check
+# No-More-AIslop
 
 Reviews one website per run, against the 7 signs of AI slop, and gives
 concrete fixes. A site with 3 or more signs reads as AI slop. A site with
